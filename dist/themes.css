@@ -12,14 +12,14 @@ html[data-theme]:not([data-theme="original"]) .hero-copy>p,
 html[data-theme]:not([data-theme="original"]) .about-body>p:not(.large),
 html[data-theme]:not([data-theme="original"]) .project-summary,
 html[data-theme]:not([data-theme="original"]) .dialog-detail :is(p,li){color:var(--muted)}
-html[data-theme]:not([data-theme="original"]) :is(h1>span,.steps>div>span,.asterisk,nav a:hover,.text-link:hover){color:var(--accent-text)}
+html[data-theme]:not([data-theme="original"]) :where(h1>span,.steps>div>span,.asterisk,nav a:hover,.text-link:hover){color:var(--accent-text)}
 html[data-theme]:not([data-theme="original"]) :is(.about,.dialog-status){background:var(--surface)}
 html[data-theme]:not([data-theme="original"]) .orbit{color:var(--on-accent)}
 html[data-theme]:not([data-theme="original"]) .orbit text{fill:var(--on-accent)}
 html[data-theme]:not([data-theme="original"]) .button:hover{color:var(--on-accent)}
 html[data-theme]:not([data-theme="original"]) :is(.ticker,.contact){background:var(--contact-bg);color:var(--contact-ink)}
 html[data-theme]:not([data-theme="original"]) .contact :is(p,.eyebrow){color:var(--contact-muted)}
-html[data-theme]:not([data-theme="original"]) .contact :is(h2 em,.email:hover){color:var(--contact-ink)}
+html[data-theme]:not([data-theme="original"]) .contact :where(h2 em,.email:hover){color:var(--contact-ink)}
 html[data-theme]:not([data-theme="original"]) :is(.nav-contact,.text-link,.email,.contact-links button){border-color:currentColor}
 html[data-theme]:not([data-theme="original"]) .project-cover{background:var(--surface);color:var(--ink)}
 html[data-theme]:not([data-theme="original"]) :is(.report-title em,.web-copy em){color:var(--accent-text)}
@@ -77,17 +77,16 @@ html[data-theme]:not([data-theme="original"]) .theme-trigger>span{background:con
 
 
 /* Emerald palette: 60% champagne, 30% emerald, 10% warm clay */
-html[data-theme="emerald"]{
+html:root[data-theme="emerald"]{
   --tertiary:#A65F3E;
   --tertiary-text:#88482C;
   --tertiary-soft:#D89A78;
   --on-tertiary:#FFFFFF;
 }
-html[data-theme="emerald"] :is(.progress,.orbit){background:var(--tertiary)}
-html[data-theme="emerald"] :is(.logo span,h1>span:not(.period),h1 .period,h2 em,.asterisk){color:var(--tertiary-text)}
-html[data-theme="emerald"] :is(.availability i,.contact .eyebrow i){background:var(--tertiary);box-shadow:0 0 0 4px color-mix(in srgb,var(--tertiary) 16%,transparent)}
-html[data-theme="emerald"] .ticker b{color:var(--tertiary-soft)}
-html[data-theme="emerald"] .contact h2 em,
-html[data-theme="emerald"] .contact .email:hover{color:var(--tertiary-soft)}
-html[data-theme="emerald"] .button:hover{background:var(--tertiary)}
-html[data-theme="emerald"] .story-stage{color:var(--tertiary-text)}
+html:root[data-theme="emerald"] :is(.progress,.orbit){background:var(--tertiary)}
+html:root[data-theme="emerald"] :is(.logo span,h1>span:not(.period),h1 .period,h2 em,.asterisk){color:var(--tertiary-text)}
+html:root[data-theme="emerald"] :is(.availability i,.contact .eyebrow i){background:var(--tertiary);box-shadow:0 0 0 4px color-mix(in srgb,var(--tertiary) 16%,transparent)}
+html:root[data-theme="emerald"] .ticker b{color:var(--tertiary-soft)}
+html:root[data-theme="emerald"] .contact :is(h2 em,.email:hover){color:var(--tertiary-soft)}
+html:root[data-theme="emerald"] .button:hover{background:var(--tertiary)}
+html:root[data-theme="emerald"] .story-stage{color:var(--tertiary-text)}
