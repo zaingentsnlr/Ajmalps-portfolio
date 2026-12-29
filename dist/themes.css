@@ -43,7 +43,9 @@ html[data-theme]:not([data-theme="original"]) .project-cover:hover .circle-arrow
 .theme-note{display:block;margin-top:18px;font-size:11px;color:var(--muted)}
 body.theme-open{overflow:hidden}
 body,.about,.project-cover,.contact,.ticker,.theme-trigger{transition:background-color .25s ease,color .25s ease}
-@media(max-width:600px){.theme-trigger{right:14px;bottom:calc(14px + env(safe-area-inset-bottom))}#theme-dialog{padding:24px 18px}footer{padding-bottom:90px}}
+@media(max-width:1024px){footer{padding-bottom:90px}}
+@media(max-width:600px){.theme-trigger{right:14px;bottom:calc(14px + env(safe-area-inset-bottom))}#theme-dialog{padding:24px 18px}}
+@media(max-width:360px){.theme-options{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){body,.about,.project-cover,.contact,.ticker,.theme-trigger{transition:none}}
 
 /* Tertiary accents: supporting details only; Original stays unchanged. */
