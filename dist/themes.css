@@ -5,7 +5,6 @@
 :root[data-theme="graphite"]{color-scheme:dark;--bg:#23262F;--ink:#f5f7ee;--muted:#b9bfc9;--accent:#B6FF2E;--surface:#30343e;--accent-text:#B6FF2E;--on-accent:#23262F;--line:color-mix(in srgb,#f5f7ee 20%,#23262F);--contact-bg:#30343e;--contact-ink:#f5f7ee;--contact-muted:#b9bfc9}
 :root[data-theme="apricot"]{color-scheme:light;--bg:#FFD6A5;--ink:#32154e;--muted:#65485d;--accent:#6A00F4;--surface:#f4c897;--accent-text:#6A00F4;--on-accent:#ffffff;--line:color-mix(in srgb,#32154e 20%,#FFD6A5);--contact-bg:#32154e;--contact-ink:#FFD6A5;--contact-muted:#FFD6A5}
 :root[data-theme="dragonfruit"]{color-scheme:dark;--bg:#1E1033;--ink:#fff1f8;--muted:#cbb7d5;--accent:#FF4696;--surface:#302041;--accent-text:#FF78B2;--on-accent:#1E1033;--line:color-mix(in srgb,#fff1f8 20%,#1E1033);--contact-bg:#302041;--contact-ink:#fff1f8;--contact-muted:#cbb7d5}
-:root[data-theme="neon"]{color-scheme:dark;--bg:#2D1B69;--ink:#f7f4ff;--muted:#c6bcdf;--accent:#C8FF3D;--surface:#3b287c;--accent-text:#C8FF3D;--on-accent:#2D1B69;--line:color-mix(in srgb,#f7f4ff 20%,#2D1B69);--contact-bg:#3b287c;--contact-ink:#f7f4ff;--contact-muted:#c6bcdf}
 :root[data-theme="iris"]{color-scheme:dark;--bg:#3A0CA3;--ink:#fffbee;--muted:#d1c2eb;--accent:#FFF275;--surface:#491caf;--accent-text:#FFF275;--on-accent:#3A0CA3;--line:color-mix(in srgb,#fffbee 20%,#3A0CA3);--contact-bg:#491caf;--contact-ink:#fffbee;--contact-muted:#d1c2eb}
 :root[data-theme="emerald"]{color-scheme:light;--bg:#F8E7C9;--ink:#123e31;--muted:#526153;--accent:#064E3B;--surface:#ecdbbb;--accent-text:#064E3B;--on-accent:#ffffff;--line:color-mix(in srgb,#123e31 20%,#F8E7C9);--contact-bg:#123e31;--contact-ink:#F8E7C9;--contact-muted:#F8E7C9}
 
@@ -59,8 +58,6 @@ body,.about,.project-cover,.contact,.ticker,.theme-trigger{transition:background
 .theme-option[data-palette="apricot"]{--swatch-c:#32154E}
 :root[data-theme="dragonfruit"]{--tertiary:#FFE0EC;--on-tertiary:#1E1033;--tertiary-text:#FFE0EC}
 .theme-option[data-palette="dragonfruit"]{--swatch-c:#FFE0EC}
-:root[data-theme="neon"]{--tertiary:#DDD4F5;--on-tertiary:#2D1B69;--tertiary-text:#DDD4F5}
-.theme-option[data-palette="neon"]{--swatch-c:#DDD4F5}
 :root[data-theme="iris"]{--tertiary:#FFF8E7;--on-tertiary:#3A0CA3;--tertiary-text:#FFF8E7}
 .theme-option[data-palette="iris"]{--swatch-c:#FFF8E7}
 :root[data-theme="emerald"]{--tertiary:#A65F3E;--on-tertiary:#FFFFFF;--tertiary-text:#88482C}

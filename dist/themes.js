@@ -1,6 +1,6 @@
 /* Run before rendering to restore a visitor's palette without a flash. */
 (() => {
-  const themes = [{"id":"original","bg":"#f4f2eb"},{"id":"crimson","bg":"#1A1A1A"},{"id":"blue","bg":"#F5F3F3"},{"id":"graphite","bg":"#23262F"},{"id":"apricot","bg":"#FFD6A5"},{"id":"dragonfruit","bg":"#1E1033"},{"id":"neon","bg":"#2D1B69"},{"id":"iris","bg":"#3A0CA3"},{"id":"emerald","bg":"#F8E7C9"}];
+  const themes = [{"id":"original","bg":"#f4f2eb"},{"id":"crimson","bg":"#1A1A1A"},{"id":"blue","bg":"#F5F3F3"},{"id":"graphite","bg":"#23262F"},{"id":"apricot","bg":"#FFD6A5"},{"id":"dragonfruit","bg":"#1E1033"},{"id":"iris","bg":"#3A0CA3"},{"id":"emerald","bg":"#F8E7C9"}];
   const root = document.documentElement;
   let current = 'original';
   try { const saved = localStorage.getItem('ajmal-theme'); if (themes.some(t => t.id === saved)) current = saved; } catch {}
