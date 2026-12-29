@@ -23,8 +23,10 @@ html[data-theme]:not([data-theme="original"]) .contact :is(p,.eyebrow){color:var
 html[data-theme]:not([data-theme="original"]) .contact :is(h2 em,.email:hover){color:var(--contact-ink)}
 html[data-theme]:not([data-theme="original"]) :is(.nav-contact,.text-link,.email,.contact-links button){border-color:currentColor}
 html[data-theme]:not([data-theme="original"]) .project-cover{background:var(--surface);color:var(--ink)}
-html[data-theme]:not([data-theme="original"]) :is(.pos-word>span,.pharma-title,.pharma-title>span,.report-title em,.ganga-art>span){color:var(--accent-text)}
-html[data-theme]:not([data-theme="original"]) :is(.pharma-art p,.ganga-art p){color:var(--muted)}
+html[data-theme]:not([data-theme="original"]) :is(.pos-word>span,.pharma-title,.pharma-title>span,.report-title em,.store-title em,.web-copy em){color:var(--accent-text)}
+html[data-theme]:not([data-theme="original"]) :is(.pharma-art p,.store-art small,.web-copy p){color:var(--muted)}
+html[data-theme]:not([data-theme="original"]) .store-title{color:var(--ink)}
+html[data-theme]:not([data-theme="original"]) .rail-arc{color:var(--accent-text)}
 html[data-theme]:not([data-theme="original"]) .circle-arrow{border-color:var(--muted)}
 html[data-theme]:not([data-theme="original"]) .project-cover:hover .circle-arrow{color:var(--bg)}
 .receipt,.paper{color:#24251f}
@@ -69,8 +71,8 @@ body,.about,.project-cover,.contact,.ticker,.theme-trigger{transition:background
 html[data-theme]:not([data-theme="original"]) .steps>div>span{color:var(--tertiary-text)}
 html[data-theme]:not([data-theme="original"]) .cover-top .status{background:var(--tertiary);color:var(--on-tertiary);opacity:1;padding:4px 7px;border-radius:20px}
 html[data-theme]:not([data-theme="original"]) .dialog-status{background:var(--tertiary);color:var(--on-tertiary)}
-html[data-theme]:not([data-theme="original"]) .route i,html[data-theme]:not([data-theme="original"]) .route b{background:var(--tertiary);color:var(--on-tertiary)}
-html[data-theme]:not([data-theme="original"]) .route:before{border-color:var(--tertiary-text)}
+html[data-theme]:not([data-theme="original"]) .store-tags span{background:var(--bg);color:var(--ink);border-color:var(--line)}
+html[data-theme]:not([data-theme="original"]) .web-card-featured{border-left-color:var(--tertiary)}
 html[data-theme]:not([data-theme="original"]) .theme-trigger>span{background:conic-gradient(var(--accent) 0 45%,var(--bg) 45% 80%,var(--tertiary) 80% 100%)}
 .theme-option:not([data-palette="original"]) .theme-swatch{background:conic-gradient(var(--swatch-a) 0 45%,var(--swatch-b) 45% 80%,var(--swatch-c) 80% 100%)}
 
