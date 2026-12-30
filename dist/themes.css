@@ -84,8 +84,7 @@ html:root[data-theme="emerald"]{
   --on-tertiary:#FFFFFF;
 }
 html:root[data-theme="emerald"] :is(.progress,.orbit){background:var(--tertiary)}
-html:root[data-theme="emerald"] .contact h2>span rect{fill:var(--tertiary)}
-html:root[data-theme="emerald"] .contact h2>span :is(text,circle){fill:var(--on-tertiary)}
+html:root[data-theme="emerald"] .contact h2>span :is(text,circle){fill:var(--tertiary-soft)}
 html:root[data-theme="emerald"] :is(.logo span,h1>span:not(.period),h1 .period,h2 em,.asterisk){color:var(--tertiary-text)}
 html:root[data-theme="emerald"] :is(.availability i,.contact .eyebrow i){background:var(--tertiary);box-shadow:0 0 0 4px color-mix(in srgb,var(--tertiary) 16%,transparent)}
 html:root[data-theme="emerald"] .ticker b{color:var(--tertiary-soft)}
